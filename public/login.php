@@ -46,14 +46,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <?= csrf_field() ?>
             <div class="mb-3">
                 <label class="form-label">E-mail</label>
-                <input class="form-control" type="email" name="email" required value="admin@lavajatoexpress.com">
+                <input class="form-control" type="email" name="email" required>
             </div>
             <div class="mb-3">
                 <label class="form-label">Senha</label>
-                <input class="form-control" type="password" name="senha" required value="admin123">
+                <input class="form-control" type="password" name="senha" required>
             </div>
             <button class="btn btn-primary w-100" type="submit">Entrar</button>
-            <p class="text-muted small mt-3 mb-0 text-center">Usuário padrão: admin@lavajatoexpress.com / admin123</p>
         </form>
     </main>
 </body>
