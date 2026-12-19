@@ -101,14 +101,22 @@ O workflow de autenticação permite gerar novas capturas pela opção **Run wor
 
 ## Telas do sistema
 
-Capturas reais do sistema em homologação, com banco descartável e sem dados de clientes. A tela de acesso abaixo mostra o modo normal (sem preenchimento automático).
+Capturas reais geradas em homologação isolada, com registros inteiramente fictícios. O login de demonstração é preenchido automaticamente somente quando o modo de teste está habilitado.
 
 ### Painel principal
 
-![Painel — lavajato express](docs/screenshots/dashboard.jpg)
+![Painel principal — lavajato-express](docs/screenshots/dashboard.jpg)
 
-### Tela de login
+### Cadastro e gestão de clientes
 
-![Login — lavajato express](docs/screenshots/login.jpg)
+![Cadastro e gestão de clientes — lavajato-express](docs/screenshots/clientes.jpg)
 
-[Execução que gerou as imagens](https://github.com/domgaga79/lavajato-express/actions/runs/50482364841).
+### Catálogo de serviços
+
+![Catálogo de serviços — lavajato-express](docs/screenshots/servicos.jpg)
+
+### Acesso de demonstração
+
+![Acesso de demonstração — lavajato-express](docs/screenshots/login.jpg)
+
+[Execução que gerou as capturas](https://github.com/domgaga79/lavajato-express/actions/runs/50483237452).
