@@ -35,6 +35,8 @@ Sistema web completo para controle de lava jato, estética automotiva e serviço
 
 ## Instalação no ambiente de teste
 
+[Guia detalhado de instalação e homologação](docs/INSTALACAO.md) (banco vazio, configuração local, administrador fictício e checklist).
+
 1. Prepare um ambiente PHP e MySQL/MariaDB compatível com os requisitos do projeto.
 2. Crie um banco vazio exclusivamente para teste e revise [database/schema.sql](database/schema.sql) antes de importá-lo. O arquivo contém estrutura selecionada; ajustes e dados iniciais podem ser necessários.
 3. Copie `app/config.example.php` para `app/config.php` e configure as credenciais localmente. Não comite o arquivo de configuração real.
@@ -86,3 +88,5 @@ Crie o banco pelo painel da hospedagem e, após revisão, use `database/schema.s
 ## Validação automatizada
 
 O GitHub Actions verifica a sintaxe dos arquivos PHP versionados com PHP 8.4. Essa checagem não executa a aplicação, não acessa banco de dados e não realiza deploy. A instalação e os fluxos de negócio precisam de homologação separada.
+
+O [workflow de schema MariaDB](https://github.com/domgaga79/lavajato-express/actions/workflows/schema-check.yml) verifica a importação das 12 tabelas em banco descartável, sem dados reais, além da ausência de contas iniciais. Consulte o status da execução antes de considerar a estrutura validada.
