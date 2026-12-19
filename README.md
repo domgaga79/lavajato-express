@@ -1,5 +1,7 @@
 # LavaJato Express
 
+[![PHP 8.4 — sintaxe](https://github.com/domgaga79/lavajato-express/actions/workflows/php-lint.yml/badge.svg)](https://github.com/domgaga79/lavajato-express/actions/workflows/php-lint.yml)
+
 **Site do projeto:** [lavajato.bacuridigital.com](https://lavajato.bacuridigital.com) · [Catálogo Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas)
 
 > **Escopo deste repositório:** importação inicial parcial do código-fonte. A estrutura SQL foi extraída sem dados de produção; credenciais, dados pessoais e dependências adicionais não acompanham a publicação. A instalação completa ainda precisa ser validada.
@@ -80,3 +82,7 @@ A importação não inclui contas pré-configuradas nem dados iniciais de produ�
 ### Banco no cPanel
 
 Crie o banco pelo painel da hospedagem e, após revisão, use `database/schema.sql` no ambiente de teste.
+
+## Validação automatizada
+
+O GitHub Actions verifica a sintaxe dos arquivos PHP versionados com PHP 8.4. Essa checagem não executa a aplicação, não acessa banco de dados e não realiza deploy. A instalação e os fluxos de negócio precisam de homologação separada.
