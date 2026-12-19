@@ -115,8 +115,18 @@ Capturas reais geradas em homologação isolada, com registros inteiramente fict
 
 ![Catálogo de serviços — lavajato-express](docs/screenshots/servicos.jpg)
 
+### Ordens de serviço
+
+![Ordens de serviço — lavajato-express](docs/screenshots/ordens.jpg)
+
+### Painel de lavagem
+
+![Painel de lavagem — lavajato-express](docs/screenshots/painel_lavagem.jpg)
+
 ### Acesso de demonstração
 
 ![Acesso de demonstração — lavajato-express](docs/screenshots/login.jpg)
 
 [Execução que gerou as capturas](https://github.com/domgaga79/lavajato-express/actions/runs/50483237452).
+
+[Execução das telas operacionais](https://github.com/domgaga79/lavajato-express/actions/runs/50483937114).
