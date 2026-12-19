@@ -1,5 +1,9 @@
 # LavaJato Express
 
+**Site do projeto:** [lavajato.bacuridigital.com](https://lavajato.bacuridigital.com) · [Catálogo Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas)
+
+> **Escopo deste repositório:** importação inicial parcial do código-fonte. A estrutura SQL foi extraída sem dados de produção; credenciais, dados pessoais e dependências adicionais não acompanham a publicação. A instalação completa ainda precisa ser validada.
+
 Sistema web completo para controle de lava jato, estética automotiva e serviços rápidos.
 
 ## Tecnologia
@@ -27,47 +31,17 @@ Sistema web completo para controle de lava jato, estética automotiva e serviço
 - Logs de ações
 - OG tags e ícone SVG
 
-## Instalação rápida
+## Instalação no ambiente de teste
 
-1. Crie o banco de dados no servidor.
-2. Importe o arquivo:
+1. Prepare um ambiente PHP e MySQL/MariaDB compatível com os requisitos do projeto.
+2. Crie um banco vazio exclusivamente para teste e revise [database/schema.sql](database/schema.sql) antes de importá-lo. O arquivo contém estrutura selecionada; ajustes e dados iniciais podem ser necessários.
+3. Copie `app/config.example.php` para `app/config.php` e configure as credenciais localmente. Não comite o arquivo de configuração real.
+4. Configure a raiz pública conforme a estrutura da aplicação e valide autenticação, permissões e os módulos antes de qualquer implantação.
+5. Crie os usuários iniciais por um procedimento administrativo seguro; não reutilize credenciais de demonstração.
 
-```sql
-database/lavajato_schema.sql
-```
+## Acesso inicial
 
-3. Edite o arquivo:
-
-```php
-app/config.php
-```
-
-Altere os dados:
-
-```php
-define('DB_HOST', 'localhost');
-define('DB_NAME', 'bacuridi_lavajato');
-define('DB_USER', 'seu_usuario');
-define('DB_PASS', 'sua_senha');
-```
-
-4. Suba as pastas para o servidor.
-5. Acesse:
-
-```text
-/public/login.php
-```
-
-Se seu domínio já apontar direto para a pasta `public`, acesse apenas o domínio.
-
-## Login padrão
-
-```text
-E-mail: admin@lavajatoexpress.com
-Senha: admin123
-```
-
-Altere a senha imediatamente após o primeiro acesso.
+A importação não inclui contas pré-configuradas nem dados iniciais de produção. Crie usuários autorizados no ambiente de teste e defina senhas próprias.
 
 ## Perfis
 
@@ -103,10 +77,6 @@ Altere a senha imediatamente após o primeiro acesso.
 - Integração avançada com WhatsApp
 - Controle automático de consumo de produtos por serviço
 
-### Se o servidor não permitir `CREATE DATABASE`
+### Banco no cPanel
 
-Use o arquivo alternativo abaixo depois de selecionar o banco no phpMyAdmin:
-
-```sql
-database/lavajato_schema_importar_no_banco.sql
-```
+Crie o banco pelo painel da hospedagem e, após revisão, use `database/schema.sql` no ambiente de teste.
